@@ -6,7 +6,7 @@ The pdf below illustrates my _**Low NOx Hydrogen Combustor**_ research project:
 
 ***
 
-## VIDEOS
+## Videos
 
 
 **Video Test #4**
