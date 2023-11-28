@@ -1,4 +1,6 @@
-# Please Read Me First!
+# Low NOx Hydrogen Combustor ‐ Research Project
+## Please Read Me First!
+
 The pdf below illustrates my _**Low NOx Hydrogen Combustor**_ research project:
 
 [Research Project - H2 Combustor-2.pdf](https://github.com/lostangel26/Combustor_Portfolio/files/13305229/Research.Project.-.H2.Combustor-2.pdf)
