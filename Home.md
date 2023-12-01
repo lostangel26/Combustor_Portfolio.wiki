@@ -15,12 +15,12 @@ The following conditions were tested and can be seen in the videos below:
 ## Videos of Tests 4 & 5
 
 
-**Video Test #4**
+### Test #4
 
 https://github.com/lostangel26/Combustor_Portfolio/assets/125773006/ba4cc306-62f3-43f1-9035-4d90664c41a9
 
 
-**Video Test #5**
+### Test #5
 
 https://github.com/lostangel26/Combustor_Portfolio/assets/125773006/186eff72-36b3-4ca6-a965-851356ea06c2
 
@@ -43,7 +43,7 @@ The sections below will detail the results in a "Temperature vs NOx" graph. Thre
 
 ## Videos of Tests 6 & 7
 
-### Test #6:
+### Test #6
 
 
 https://github.com/lostangel26/Combustor_Portfolio/assets/125773006/1dfea566-d163-4009-9e48-bb015c590af6
@@ -53,7 +53,7 @@ https://github.com/lostangel26/Combustor_Portfolio/assets/125773006/1dfea566-d16
 
 
 
-### Test #7:
+### Test #7
 
 https://github.com/lostangel26/Combustor_Portfolio/assets/125773006/774ef644-7578-4f7d-bf89-96477b28eb31
 
