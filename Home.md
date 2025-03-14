@@ -1,4 +1,4 @@
-# Low NOx Hydrogen Combustor ‐ Research Project
+# Low NOx Hydrogen Combustor ‐ Earth Prize Project (Hydroflame)
 ## Please Read Me First!
 
 The pdf below illustrates my _**Low NOx Hydrogen Combustor**_ research project:
